@@ -3,6 +3,10 @@ Changelog
 
 Version 2
 ---------
+Version 2.8.4
+    - Make health endpoint return 503 on non-loaded tenants
+    - Update dependencies fixing several known vulnerabilites
+
 Version 2.8.3
     - Fix data validation for binary files (indexes), potentially leading to missing data
     - Update vulnerable dependencies
